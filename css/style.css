@@ -1,0 +1,488 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  color: #434455;
+}
+
+h1,
+h2,
+h3 {
+  color: #2e2f42;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.11111;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+button {
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  background: #4d5ae5;
+  cursor: pointer;
+}
+
+ul,
+li,
+a {
+  list-style: none;
+  text-decoration: none;
+  color: inherit;
+  line-height: 1.5;
+}
+
+.container {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 120px 156px;
+}
+
+/**** Header section start ****/
+
+.main_header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid #e7e9fc;
+}
+
+.main_header .navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar_menu {
+  display: flex;
+  align-items: center;
+  gap: 76px;
+}
+
+.navbar_logo {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.navbar_list {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  font-weight: 500;
+  color: #2e2f42;
+}
+
+.navbar_link {
+  position: relative;
+  transition-timing-function: 0.25s;
+}
+
+.navbar_link::after {
+  content: "";
+  height: 4px;
+  width: 100%;
+  border-radius: 2px;
+  background: #404bbf;
+  display: block;
+  position: absolute;
+  left: 0;
+  bottom: -29px;
+  opacity: 0;
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+
+.navbar_link:hover,
+.navbar_link:focus,
+.navbar_contacts a:hover {
+  color: #404bbf;
+}
+
+.navbar_link:hover::after,
+.navbar_link:focus::after {
+  opacity: 1;
+}
+
+.navbar_contacts {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*** Header section end ****/
+
+/**** Main section starts ****/
+
+/** Main section > Showcase section starts **/
+
+.showcase_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  min-height: 600px;
+  background-image: linear-gradient(rgba(46, 47, 66, 0.7)),
+    url(../images/showcase-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.showcase_content:hover {
+  opacity: 0.8;
+  transition: opacity 0.7s ease-in-out;
+}
+
+.showcase_content h1 {
+  max-width: 600px;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.07143;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #ffffff;
+}
+
+.showcase_content button {
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+.showcase_content button:hover {
+  background: #404bbf;
+}
+
+/** Main section > Showcase section end **/
+
+/** Main section > About Us section start **/
+
+.about_us {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.about_us_list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.about_us_list > li {
+  width: 264px;
+}
+
+.about_us_icons {
+  width: 264px;
+  height: 112px;
+  border-radius: 4px;
+  border: 1px solid #8e8f99;
+  background: #f4f4fd;
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.about_us_icon {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  top: 24px;
+  left: 100px;
+}
+
+.about_us_list > li > h3 {
+  margin-bottom: 8px;
+}
+
+/** Main section > About Us section end **/
+
+/** Main section > Our Team section start **/
+
+.our_team {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 72px;
+  background: #f4f4fd;
+}
+
+.our_team_list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.our_team_list > li {
+  text-align: center;
+  background: #ffffff;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+.our_team_list > li:hover {
+  text-align: center;
+  background: #ffffff;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+.our_team_list > li:hover .our_team_icon_box {
+  background: #404bbf;
+}
+
+.our_team_list > li img {
+  margin: 0;
+  display: block;
+}
+
+.our_team .card_description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 16px;
+}
+
+.our_team .card_description > h3,
+.our_team .card_description > p {
+  margin: 0;
+}
+
+.our_team_icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.our_team_icon_box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: #4d5ae5;
+  border-radius: 50%;
+  transition: background-color 0.25s ease-in-out;
+}
+
+.our_team_list > li .our_team_icon_box:hover {
+  cursor: pointer;
+  transition: background-color 0.25s cubic-bezier(0.075, 0.82, 0.165, 1);
+  background-color: #31d0aa;
+}
+
+.our_team_icon {
+  width: 16px;
+  height: 16px;
+}
+
+/** Main section > Our Team section end **/
+
+/** Main section > Our Portfolio section start **/
+
+.our_portfolio > h2 {
+  margin-bottom: 24px;
+}
+
+.our_portfolio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 48px;
+}
+
+.our_portfolio img {
+  display: block;
+}
+
+.our_portfolio_list_top,
+.our_portfolio_list_bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.our_portfolio_list_top > li,
+.our_portfolio_list_bottom > li {
+  background: #ffffff;
+}
+
+.our_portfolio_list_top > li:hover,
+.our_portfolio_list_bottom > li:hover {
+  cursor: pointer;
+  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+.card_overlay_container {
+  position: relative;
+  overflow: hidden;
+}
+
+.card_overlay {
+  padding: 40px 32px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  background-color: #4d5ae5;
+  color: #f4f4fd;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: translateX(-100%);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.our_portfolio_list_top > li:hover .card_overlay,
+.our_portfolio_list_bottom > li:hover .card_overlay {
+  transform: translateX(0);
+}
+
+.our_portfolio .card_description {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px 16px;
+  border: 1px solid #e7e9fc;
+}
+
+.our_portfolio .card_description > h3,
+.our_portfolio .card_description > p {
+  margin: 0;
+}
+
+/** Main section > Our Portfolio section end **/
+
+/** Main section > Footer section start **/
+
+.main_footer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: #2e2f42;
+}
+
+.footer_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 100px 156px;
+  gap: 120px;
+}
+
+.footer_content_about {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 264px;
+  color: #f4f4fd;
+}
+
+.footer_content h4 {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.footer_content_media {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer_content_media h5 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.footer_content_media_icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer_content_media_icon_box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  width: 40px;
+  background: #4d5ae5;
+  border-radius: 50%;
+  transition: background-color 0.25s ease-in-out;
+}
+
+.footer_content_media_icon_box:hover {
+  cursor: pointer;
+  transition: background-color 0.25s cubic-bezier(0.075, 0.82, 0.165, 1);
+  background-color: #31d0aa;
+}
+
+.footer_content_media_icon {
+  width: 24px;
+  height: 24px;
+}
+
+/** Main section > Footer section end **/
+
+/**** Main section end ****/
